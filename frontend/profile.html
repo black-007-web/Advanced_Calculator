@@ -1223,6 +1223,17 @@
     camera.updateProjectionMatrix();
     renderer.setSize(window.innerWidth, window.innerHeight);
   });
+
+  document.addEventListener('click', function (e) {
+  var link = e.target.closest ? e.target.closest('a[href="#site-footer"]') : null;
+  if (!link) return;
+  var target = document.getElementById('site-footer');
+  if (!target) return;
+  e.preventDefault();
+  e.stopImmediatePropagation();
+  target.scrollIntoView({ behavior: 'smooth', block: 'end' });
+}, true);
+  
 </script>
 
 <script src="profile.js"></script>
