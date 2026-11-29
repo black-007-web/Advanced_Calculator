@@ -30,7 +30,7 @@
   }
 
   body, html { margin:0; padding:0; font-family: 'Orbitron', sans-serif; }
-
+  html { scroll-behavior: smooth; }
   /* Navbar */
   nav {
     display:flex;
@@ -941,7 +941,7 @@
 <footer class="site-footer" id="site-footer">
   <div class="sf-wrap">
 
-    <div class="sf-grid">
+     <div class="sf-grid" data-aos="fade-up">
 
       <div class="sf-brand">
         <a class="sf-logo" href="#home"><span class="sf-mark">MF</span>Mohammad Farial</a>
@@ -971,7 +971,7 @@
           <li><a href="#about">About</a></li>
           <li><a href="#skills">Skills</a></li>
           <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#site-footer">Contact</a></li>
         </ul>
       </div>
 
@@ -999,7 +999,9 @@
 
     <!-- Creator identity -->
     <div class="sf-id">
-      <div class="sf-ring" aria-hidden="true">MF</div>
+    <div class="sf-ring">
+  <img src="dp.png" alt="Mohammad Farial" onerror="this.parentNode.textContent='MF'">
+</div>
       <div class="sf-id-body">
         <span class="sf-id-label">Designed and built by</span>
         <svg class="sf-sig" viewBox="0 0 900 90" role="img" aria-label="Mohammad Farial Bin Shah">
